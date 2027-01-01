@@ -49,7 +49,7 @@ export function sanitizeUrl(url: string): string {
   if (!url) return '';
   const trimmed = url.trim();
   if (trimmed.startsWith('/') && !trimmed.startsWith('//')) {
-    return trimmed;
+    return `${import.meta.env.BASE_URL}${trimmed.replace(/^\/+/, '')}`;
   }
   if (/^data:image\/(png|jpeg|jpg|webp);base64,[A-Za-z0-9+/=]+$/i.test(trimmed)) {
     return trimmed;

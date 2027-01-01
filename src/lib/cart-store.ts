@@ -282,7 +282,6 @@ export const useCartStore = create<StoreState>()(
         items: state.items,
         wishlist: state.wishlist,
         compareIds: state.compareIds,
-        orders: state.orders,
         promoCode: state.promoCode,
         theme: state.theme,
       }),

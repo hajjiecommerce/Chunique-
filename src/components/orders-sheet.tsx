@@ -55,8 +55,8 @@ export function OrdersSheet({ onNavigate }: OrdersSheetProps) {
           <SheetTitle>سجل الطلبات</SheetTitle>
           <SheetDescription className="tabular-nums">
             {orders.length === 0
-              ? 'لا توجد طلبات مسجلة على هذا الجهاز بعد'
-              : `${orders.length} ${orders.length === 1 ? 'طلب' : 'طلبات'} محفوظة محلياً`}
+              ? 'لا توجد طلبات في هذه الجلسة بعد'
+              : `${orders.length} ${orders.length === 1 ? 'طلب' : 'طلبات'} في هذه الجلسة`}
           </SheetDescription>
         </SheetHeader>
 
@@ -67,7 +67,7 @@ export function OrdersSheet({ onNavigate }: OrdersSheetProps) {
             </div>
             <h3 className="mt-4 font-display text-xl text-foreground">لا توجد فواتير بعد</h3>
             <p className="mt-1.5 max-w-[260px] text-sm text-muted-foreground">
-              تبقى طلباتك المكتملة محفوظة هنا للرجوع إليها في أي وقت حتى دون اتصال.
+              يتم إرسال الطلبات عبر واتساب ولا تحفظ بعد انتهاء هذه الجلسة.
             </p>
             <Button
               variant="secondary"

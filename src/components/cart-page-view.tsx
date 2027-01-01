@@ -79,36 +79,6 @@ export function CartPageView({ onNavigate }: CartPageViewProps) {
     toast.success('تم تطبيق رمز الخصم', { description: res.message });
   };
 
-  const submitOrderToNetlify = (order: Order) => {
-    if (
-      typeof window === 'undefined' ||
-      !navigator.onLine ||
-      ['localhost', '127.0.0.1'].includes(window.location.hostname)
-    ) {
-      return;
-    }
-    const formBody = new URLSearchParams({
-      'form-name': 'orders',
-      orderId: order.id,
-      name: order.customer.fullName,
-      email: order.customer.email,
-      phone: order.customer.phone,
-      address: `${order.customer.address}، ${order.customer.city}${order.customer.postalCode ? ` ${order.customer.postalCode}` : ''}`,
-      lines: order.items
-        .map((i) => `${i.name} (${i.variantLabel}) × ${i.quantity}`)
-        .join(' | '),
-      subtotal: String(order.subtotal),
-      shipping: String(order.shipping),
-      total: String(order.total),
-      paymentMethod: 'whish',
-    });
-    void fetch('/', {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-      body: formBody.toString(),
-    }).catch(() => undefined);
-  };
-
   const whatsappContext = {
     siteName,
     whatsapp,
@@ -157,7 +127,6 @@ export function CartPageView({ onNavigate }: CartPageViewProps) {
       'whish'
     );
 
-    submitOrderToNetlify(order);
     setInvoiceOrder(order);
     window.scrollTo({ top: 0, behavior: 'smooth' });
     toast.success(`تم إصدار الفاتورة #${order.id}`, {
