@@ -12,7 +12,7 @@ import {
 } from '@/components/ui/sheet';
 import { Button } from '@/components/ui/button';
 import { Separator } from '@/components/ui/separator';
-import { cn } from '@/lib/utils';
+import { cn, sanitizeUrl } from '@/lib/utils';
 
 interface CategorySidebarProps {
   route: AppRoute;
@@ -49,7 +49,7 @@ export function CategorySidebar({
         <SheetHeader className="p-4 border-b border-border text-right">
           <div className="flex items-center gap-2.5">
             <img
-              src="/site-icon.jpg"
+              src={sanitizeUrl('/site-icon.jpg')}
               alt="شعار الموقع"
               className="h-8 w-8 rounded-lg object-contain shrink-0 border border-border/80 bg-white p-0.5 shadow-xs"
             />
