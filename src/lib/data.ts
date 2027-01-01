@@ -12,7 +12,7 @@ export const STANDARD_SHIPPING_FEE = SHIPPING_FEE;
 
 export const calcShipping = (subtotal: number): number =>
   subtotal >= FREE_SHIPPING_THRESHOLD || subtotal === 0 ? 0 : SHIPPING_FEE;
-export const HERO_IMAGE = '/src/assets/images/hero_kanso_living_1798720330358.jpg';
+export const HERO_IMAGE = `${import.meta.env.BASE_URL}src/assets/images/hero_kanso_living_1798720330358.jpg`;
 
 export const PROMO_CODES: Record<string, { discountPercent: number; label: string }> = {
   KANSO10: { discountPercent: 10, label: 'خصم ترحيبي 10%' },

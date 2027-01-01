@@ -28,7 +28,7 @@ export function Header({ route, onNavigate }: HeaderProps) {
   const updateSettings = useSettingsStore((s) => s.updateSettings);
   const { itemCount } = computeCartTotals(items, promoCode);
 
-  const safeLogo = sanitizeUrl(logo || '/site-icon.jpg');
+  const safeLogo = sanitizeUrl(logo || `${import.meta.env.BASE_URL}site-icon.jpg`);
   const navCategories = getVisibleSortedCategories(categories)
     .filter((c) => c.slug !== 'all')
     .slice(0, 3);

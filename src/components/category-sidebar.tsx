@@ -49,7 +49,7 @@ export function CategorySidebar({
         <SheetHeader className="p-4 border-b border-border text-right">
           <div className="flex items-center gap-2.5">
             <img
-              src="/site-icon.jpg"
+              src={`${import.meta.env.BASE_URL}site-icon.jpg`}
               alt="شعار الموقع"
               className="h-8 w-8 rounded-lg object-contain shrink-0 border border-border/80 bg-white p-0.5 shadow-xs"
             />

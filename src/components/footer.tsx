@@ -27,7 +27,7 @@ export function Footer({ onNavigate }: FooterProps) {
   const freeShippingThreshold = useSettingsStore((s) => s.freeShippingThreshold);
   const promo = useSettingsStore((s) => s.promo);
 
-  const safeLogo = sanitizeUrl(logo || '/site-icon.jpg');
+  const safeLogo = sanitizeUrl(logo || `${import.meta.env.BASE_URL}site-icon.jpg`);
   const visibleCategories = getVisibleSortedCategories(categories).filter((c) => c.slug !== 'all');
 
   return (
