@@ -1,0 +1,45 @@
+[
+  {
+    "id": "0",
+    "slug": "all",
+    "name": "الكل",
+    "description": "جميع الإصدارات المختارة عبر الإلكترونيات والأزياء والمنزل والمطبخ والعناية.",
+    "order": 0,
+    "visible": true
+  },
+  {
+    "id": "1",
+    "slug": "electronics",
+    "name": "إلكترونيات",
+    "description": "أجهزة صوت وإضاءة لاسلكية مصممة من الأخشاب الطبيعية والألمنيوم المصقول.",
+    "image": "/src/assets/images/product_speaker_walnut_1798720330812.jpg",
+    "order": 1,
+    "visible": true
+  },
+  {
+    "id": "2",
+    "slug": "fashion",
+    "name": "أزياء",
+    "description": "حقائب وإكسسوارات يومية من الجلد الطبيعي المدبوغ نباتياً.",
+    "image": "/src/assets/images/product_tote_leather_1798720331578.jpg",
+    "order": 2,
+    "visible": true
+  },
+  {
+    "id": "3",
+    "slug": "home",
+    "name": "منزل ومطبخ",
+    "description": "أدوات قهوة وإضاءة دافئة وأوانٍ خزفية مصنوعة يدوياً لمساحات هادئة.",
+    "image": "/src/assets/images/product_kettle_charcoal_1798720331220.jpg",
+    "order": 3,
+    "visible": true
+  },
+  {
+    "id": "4",
+    "slug": "beauty",
+    "name": "جمال وعناية",
+    "description": "منتجات عناية هادئة وتركيبات يومية طبيعية — تتوفر قريباً.",
+    "order": 4,
+    "visible": true
+  }
+]

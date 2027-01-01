@@ -1,0 +1,288 @@
+[
+  {
+    "id": "p1",
+    "slug": "wireless-headphones",
+    "sku": "KNS-EL-101",
+    "name": "سماعات لاسلكية بعزل ضوضاء",
+    "category": "electronics",
+    "categoryLabel": "إلكترونيات",
+    "price": 89.99,
+    "compareAtPrice": 119.99,
+    "badge": "الأكثر طلباً",
+    "inStock": true,
+    "stockCount": 15,
+    "rating": 4.6,
+    "featured": true,
+    "reviewCount": 124,
+    "shortDescription": "سماعات بلوتوث مع عزل ضوضاء نشط وبطارية تدوم 30 ساعة.",
+    "description": "سماعات رأس لاسلكية مصممة للاستماع اليومي المريح بوسائد إسفنجية ناعمة وعزل ضوضاء نشط متعدد المستويات. توفر البطارية حتى 30 ساعة تشغيل متواصل مع شحن سريع عبر منفذ USB-C.",
+    "image": "/src/assets/images/product_arabic_headphones_1798720547740.jpg",
+    "imageAlt": "سماعات لاسلكية سوداء مطفية بعزل ضوضاء على قاعدة ترافرتين حجرية",
+    "variants": [
+      { "id": "obsidian-black", "label": "أسود مطفي / تيتانيوم", "swatch": "#222226" },
+      { "id": "stone-silver", "label": "فضي حجري", "swatch": "#A3A5A8" }
+    ],
+    "specs": [
+      { "label": "البطارية", "value": "حتى 30 ساعة تشغيل" },
+      { "label": "عزل الضوضاء", "value": "عزل نشط (ANC)" },
+      { "label": "الاتصال", "value": "Bluetooth 5.3 + Aux" },
+      { "label": "الشحن", "value": "USB-C شحن سريع" },
+      { "label": "الضمان", "value": "سنتان" }
+    ],
+    "care": "تُمسح الوسائد بقطعة قماش ناعمة وجافة وتُحفظ داخل الحقيبة المرفقة."
+  },
+  {
+    "id": "p2",
+    "slug": "smart-watch",
+    "sku": "KNS-EL-102",
+    "name": "ساعة ذكية مقاومة للماء",
+    "category": "electronics",
+    "categoryLabel": "إلكترونيات",
+    "price": 59.5,
+    "compareAtPrice": null,
+    "badge": "متوفر",
+    "inStock": true,
+    "stockCount": 8,
+    "rating": 4.3,
+    "featured": true,
+    "reviewCount": 89,
+    "shortDescription": "تتبع للياقة البدنية ومراقبة نبضات القلب بتصميم خفيف مقاوم للماء.",
+    "description": "ساعة ذكية بإطار ألمنيوم مصقول وشاشة OLED عالية التباين تتيح قراءة واضحة تحت ضوء النهار. تدعم تتبع النشاط اليومي، مراقبة نبضات القلب، وتحليل النوم مع مقاومة كاملة للماء.",
+    "image": "/src/assets/images/product_arabic_watch_1798720548039.jpg",
+    "imageAlt": "ساعة ذكية مقاومة للماء بإطار جرافيت مصقول وسوار فحمي على حجر أبيض",
+    "variants": [
+      { "id": "graphite-charcoal", "label": "جرافيت / فحمي", "swatch": "#43464A" },
+      { "id": "silver-sand", "label": "فضي / رملي", "swatch": "#B8B2A7" }
+    ],
+    "specs": [
+      { "label": "مقاومة الماء", "value": "5ATM" },
+      { "label": "الشاشة", "value": "OLED عالية السطوع" },
+      { "label": "المستشعرات", "value": "نبضات القلب / الحركة / النوم" },
+      { "label": "البطارية", "value": "حتى 7 أيام" },
+      { "label": "الضمان", "value": "سنتان" }
+    ],
+    "care": "يُشطف السوار بماء عذب بعد السباحة ويُجفف بقطعة قماش ناعمة."
+  },
+  {
+    "id": "p3",
+    "slug": "cotton-tshirt",
+    "sku": "KNS-FA-103",
+    "name": "تيشيرت قطن 100%",
+    "category": "fashion",
+    "categoryLabel": "أزياء",
+    "price": 19.99,
+    "compareAtPrice": 29.99,
+    "badge": "عرض خاص",
+    "inStock": true,
+    "stockCount": 40,
+    "rating": 4.1,
+    "featured": false,
+    "reviewCount": 56,
+    "shortDescription": "تيشيرت مريح بقصة عصرية، مصنوع من القطن الطبيعي ومتوفر بعدة ألوان.",
+    "description": "محبوك من قطن طبيعي 100% بوزن متوسط يحافظ على شكله بعد الغسيل المتكرر. يتميز بياقة دائرية متماسكة وخياطة ناعمة لراحة يومية طوال العام.",
+    "image": "/src/assets/images/product_arabic_tshirt_1798720548189.jpg",
+    "imageAlt": "تيشيرت قطن 100% مطوي بعناية بلون رمادي عشبي وأبيض كريمي على سطح حجري",
+    "variants": [
+      { "id": "sage-stone", "label": "رمادي عشبي", "swatch": "#8D9289" },
+      { "id": "off-white", "label": "أبيض كريمي", "swatch": "#EFECE5" },
+      { "id": "charcoal", "label": "فحمي داكن", "swatch": "#2F3033" }
+    ],
+    "specs": [
+      { "label": "الخامة", "value": "قطن طبيعي 100%" },
+      { "label": "القصة", "value": "مريحة وعصرية (Regular)" },
+      { "label": "وزن القماش", "value": "210 GSM" },
+      { "label": "العناية", "value": "غسيل بارد 30°C" },
+      { "label": "المقاسات", "value": "S / M / L / XL" }
+    ],
+    "care": "يُغسل مقلوباً بماء بارد ويُجفف طبيعياً بعيداً عن الحرارة العالية."
+  },
+  {
+    "id": "p4",
+    "slug": "coffee-maker",
+    "sku": "KNS-HM-104",
+    "name": "ماكينة قهوة إسبريسو",
+    "category": "home",
+    "categoryLabel": "منزل ومطبخ",
+    "price": 149,
+    "compareAtPrice": null,
+    "badge": "الأعلى تقييماً",
+    "inStock": true,
+    "stockCount": 5,
+    "rating": 4.8,
+    "featured": true,
+    "reviewCount": 94,
+    "shortDescription": "ماكينة قهوة بضغط 15 بار لتحضير قهوة منزلية احترافية بكريما متوازنة.",
+    "description": "هيكل مدمج من الفولاذ المقاوم للصدأ واللون الأسود المطفي مع عداد ضغط أمامي ومقبض بورتافلتر خشبي. توفر مضخة بضغط 15 بار استخلاصاً غنياً مع عصا تبخير لصنع رغوة الحليب.",
+    "image": "/src/assets/images/product_arabic_espresso_1798720548868.jpg",
+    "imageAlt": "ماكينة قهوة إسبريسو من الفولاذ والأسود المطفي بمقبض خشبي وفنجان زجاجي على قاعدة حجرية",
+    "variants": [
+      { "id": "steel-walnut", "label": "ستانلس / مقبض جوز", "swatch": "#8B8E90" },
+      { "id": "matte-black", "label": "أسود مطفي", "swatch": "#242426" }
+    ],
+    "specs": [
+      { "label": "الضغط", "value": "15 Bar" },
+      { "label": "سعة الخزان", "value": "1.2 لتر قابل للفصل" },
+      { "label": "القدرة", "value": "1350W" },
+      { "label": "مبخر الحليب", "value": "فوهة ستانلس مدمجة" },
+      { "label": "الضمان", "value": "3 سنوات" }
+    ],
+    "care": "يُنصح بتنظيف الفلتر بعد كل استخدام وإزالة الترسبات مرة كل شهرين."
+  },
+  {
+    "id": "p5",
+    "slug": "mono-01-walnut-speaker",
+    "sku": "KNS-EL-105",
+    "name": "مكبر صوت مونو 01 بخشب الجوز",
+    "category": "electronics",
+    "categoryLabel": "إلكترونيات",
+    "price": 420,
+    "compareAtPrice": null,
+    "badge": "إصدار مميز",
+    "inStock": true,
+    "stockCount": 14,
+    "rating": 4.9,
+    "featured": true,
+    "reviewCount": 68,
+    "shortDescription": "هيكل من خشب الجوز الأمريكي المدهون بالزيت مع شبكة ألمنيوم ومقبض نحاسي.",
+    "description": "مكبر صوت مكتبي يجمع بين الدفء الطبيعي للخشب ودقة الصوت الرقمي عبر Wi-Fi و AirPlay و Bluetooth 5.4 مع مدخل صوت تناظري.",
+    "image": "/src/assets/images/product_speaker_walnut_1798720330812.jpg",
+    "imageAlt": "مكبر صوت لاسلكي مونو 01 من خشب الجوز الأمريكي مع شبكة ألمنيوم ومقبض نحاسي",
+    "variants": [
+      { "id": "walnut-brass", "label": "جوز طبيعي / نحاسي", "swatch": "#7B563A" },
+      { "id": "oak-silver", "label": "بلوط مدخن / فضي", "swatch": "#4F463D" }
+    ],
+    "specs": [
+      { "label": "الأبعاد", "value": "240 × 155 × 172 mm" },
+      { "label": "الوزن", "value": "3.4 kg" },
+      { "label": "القدرة", "value": "60W Class-D" },
+      { "label": "الاتصال", "value": "Wi-Fi, AirPlay, BT 5.4" },
+      { "label": "الضمان", "value": "3 سنوات" }
+    ],
+    "care": "يُمسح بقطعة مايكروفايبر جافة ويُعالج الخشب سنوياً بشمع طبيعي."
+  },
+  {
+    "id": "p6",
+    "slug": "hikari-cordless-table-lamp",
+    "sku": "KNS-HM-106",
+    "name": "مصباح هيكاري اللاسلكي",
+    "category": "home",
+    "categoryLabel": "منزل ومطبخ",
+    "price": 195,
+    "compareAtPrice": null,
+    "badge": "متوفر",
+    "inStock": true,
+    "stockCount": 26,
+    "rating": 4.8,
+    "reviewCount": 42,
+    "shortDescription": "مظلة ألمنيوم عاجية مطفية على ساق نحاسية مصقولة مع إضاءة دافئة.",
+    "description": "مصباح لاسلكي يمنح إضاءة دافئة غير مباشرة بدرجة 2700K لمدة تصل إلى 36 ساعة بشحنة واحدة عبر USB-C مع أربعة مستويات سطوع باللمس.",
+    "image": "/src/assets/images/product_lamp_ivory_1798720330558.jpg",
+    "imageAlt": "مصباح طاولة لاسلكي هيكاري بغطاء عاجي مطفي وساق نحاسية مصقولة",
+    "variants": [
+      { "id": "ivory-brass", "label": "عاجي دافئ / نحاسي", "swatch": "#E8E2D5" },
+      { "id": "slate-nickel", "label": "رمادي معدني / نيكل", "swatch": "#62686D" }
+    ],
+    "specs": [
+      { "label": "الأبعاد", "value": "Ø 185 × 310 mm" },
+      { "label": "حرارة اللون", "value": "2700K LED" },
+      { "label": "عمر البطارية", "value": "12–36 ساعة" },
+      { "label": "الخامات", "value": "ألمنيوم ونحاس مصقول" },
+      { "label": "الحماية", "value": "IP44" }
+    ],
+    "care": "يُنظف بقطعة قماش ناعمة وجافة."
+  },
+  {
+    "id": "p7",
+    "slug": "kuro-pour-over-kettle-set",
+    "sku": "KNS-HM-107",
+    "name": "طقم قهوة كورو بالتقطير",
+    "category": "home",
+    "categoryLabel": "منزل ومطبخ",
+    "price": 168,
+    "compareAtPrice": 195,
+    "badge": "إصدار محدود",
+    "inStock": true,
+    "stockCount": 9,
+    "rating": 4.9,
+    "reviewCount": 51,
+    "shortDescription": "غلاية بعنق بجعة فحمية مع إبريق زجاجي مدخن ومقابض خشبية.",
+    "description": "موزون بدقة لصب هادئ ومتحكم مع مقياس حرارة مدمج في الغطاء وقاعدة متوافقة مع جميع المواقد بما فيها الحث الحراري.",
+    "image": "/src/assets/images/product_kettle_charcoal_1798720331220.jpg",
+    "imageAlt": "غلاية قهوة كورو فحمية مع إبريق زجاجي مدخن ومقابض خشبية",
+    "variants": [
+      { "id": "charcoal-ash", "label": "فحمي مطفي / دردار", "swatch": "#38393B" },
+      { "id": "chalk-oak", "label": "أبيض طباشيري / بلوط", "swatch": "#EDEAE2" }
+    ],
+    "specs": [
+      { "label": "سعة الغلاية", "value": "900 ml" },
+      { "label": "سعة السيرفر", "value": "600 ml" },
+      { "label": "التوافق", "value": "غاز / كهرباء / حث" },
+      { "label": "المقابض", "value": "خشب دردار أوروبي" },
+      { "label": "الوزن", "value": "1.18 kg" }
+    ],
+    "care": "يُغسل يدوياً فقط للحفاظ على الطلاء المطفي والخشب."
+  },
+  {
+    "id": "p8",
+    "slug": "sora-structured-leather-tote",
+    "sku": "KNS-FA-108",
+    "name": "حقيبة سورا الجلدية اليومية",
+    "category": "fashion",
+    "categoryLabel": "أزياء",
+    "price": 340,
+    "compareAtPrice": null,
+    "badge": "متوفر",
+    "inStock": true,
+    "stockCount": 18,
+    "rating": 4.8,
+    "reviewCount": 34,
+    "shortDescription": "حقيبة يد من الجلد الإيطالي الطبيعي المدبوغ نباتياً بقاعدة ثابتة.",
+    "description": "تحافظ الحقيبة على شكلها المعماري الأنيق وتتسع لحاسوب محمول حتى 16 بوصة مع إغلاق مغناطيسي مخفي وجيبين داخليين.",
+    "image": "/src/assets/images/product_tote_leather_1798720331578.jpg",
+    "imageAlt": "حقيبة يد جلدية سورا باللون العسلي على قاعدة حجرية",
+    "variants": [
+      { "id": "saddle-cognac", "label": "عسلي طبيعي", "swatch": "#9D5B34" },
+      { "id": "deep-espresso", "label": "بني إسبريسو", "swatch": "#3F2B21" },
+      { "id": "pebble-black", "label": "أسود مطفي", "swatch": "#1F1F21" }
+    ],
+    "specs": [
+      { "label": "الأبعاد", "value": "370 × 310 × 130 mm" },
+      { "label": "ارتفاع المقبض", "value": "260 mm" },
+      { "label": "سعة الحاسوب", "value": "حتى 16 بوصة" },
+      { "label": "الخامة", "value": "جلد طبيعي كامل" },
+      { "label": "المنشأ", "value": "بورتو" }
+    ],
+    "care": "تُحفظ داخل كيس القطن المرفق بعيداً عن أشعة الشمس المباشرة."
+  },
+  {
+    "id": "p9",
+    "slug": "mori-stoneware-vessel-trio",
+    "sku": "KNS-HM-109",
+    "name": "مجموعة مزهريات موري الخزفية",
+    "category": "home",
+    "categoryLabel": "منزل ومطبخ",
+    "price": 145,
+    "compareAtPrice": null,
+    "badge": "صناعة يدوية",
+    "inStock": true,
+    "stockCount": 11,
+    "rating": 5.0,
+    "reviewCount": 29,
+    "shortDescription": "ثلاث مزهريات خزفية مصنوعة يدوياً بألوان الكريمي والرمل والأردوازي.",
+    "description": "مجموعة خزفية عالية الحرق مقاومة للماء من الداخل، مثالية للأغصان الجافة أو الزهور الطازجة وتضفي هدوءاً بصرياً على الرفوف والطاولات.",
+    "image": "/src/assets/images/product_vessel_stoneware_1798720332147.jpg",
+    "imageAlt": "ثلاث مزهريات خزفية يدوية بألوان الكريمي والرمل والأردوازي الداكن",
+    "variants": [
+      { "id": "coastal-trio", "label": "كريمي / رمل / أردوازي", "swatch": "#6B7675" },
+      { "id": "monochrome-trio", "label": "طباشيري / رمادي / طيني", "swatch": "#C9C2B6" }
+    ],
+    "specs": [
+      { "label": "الطويلة", "value": "Ø 82 × 215 mm" },
+      { "label": "الأسطوانية", "value": "Ø 92 × 182 mm" },
+      { "label": "المنخفضة", "value": "Ø 115 × 124 mm" },
+      { "label": "الخامة", "value": "خزف حجري محروق" },
+      { "label": "عزل الماء", "value": "نعم — مزجج داخلياً" }
+    ],
+    "care": "تُغسل بلطف بماء فاتر وصابون معتدل."
+  }
+]

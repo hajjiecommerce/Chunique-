@@ -1,0 +1,29 @@
+{
+  "siteName": "كانسو",
+  "logo": "/site-icon.jpg",
+  "tagline": "وجهتك الأولى للتسوق الإلكتروني",
+  "phone": "+966500000000",
+  "whatsapp": "966500000000",
+  "email": "support@example.com",
+  "address": "الرياض، المملكة العربية السعودية",
+  "freeShippingThreshold": 100,
+  "shippingFee": 25,
+  "policies": {
+    "about": "نحن متجر إلكتروني نقدم منتجات مختارة بجودة عالية.",
+    "returns": "يمكن إرجاع المنتج خلال 14 يوماً من الاستلام بشرط أن يكون بحالته الأصلية.",
+    "terms": "باستخدامك للموقع فإنك توافق على الشروط المعمول بها."
+  },
+  "theme": {
+    "primary": "#f97316",
+    "primaryForeground": "#ffffff",
+    "background": "#fafafa",
+    "foreground": "#171717",
+    "font": "Cairo"
+  },
+  "promo": {
+    "enabled": true,
+    "code": "ANS010",
+    "discountPercent": 10,
+    "bannerText": ""
+  }
+}

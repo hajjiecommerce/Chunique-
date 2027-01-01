@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>كانسو — متجر التصميم الهادئ والمنتجات اليومية</title>
+    <meta
+      name="description"
+      content="متجر كانسو للإلكترونيات والأزياء ومستلزمات المنزل والمطبخ بتجربة تطبيق ويب تقدمي قابلة للتثبيت وتعمل دون اتصال."
+    />
+    <meta property="og:title" content="كانسو — متجر التصميم الهادئ والمنتجات اليومية" />
+    <meta
+      property="og:description"
+      content="منتجات مختارة للإلكترونيات والأزياء والمنزل مع سلة تسوق محفوظة وعمل دون اتصال."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#FAF9F7" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#111113" media="(prefers-color-scheme: dark)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="كانسو" />
+    <link rel="icon" type="image/svg+xml" href="/icon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Almarai:wght@400;700&family=Cairo:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Tajawal:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="bg-background text-foreground antialiased selection:bg-primary/15 selection:text-foreground">
+    <!-- Hidden Netlify Forms blueprint for static deploy detection -->
+    <form name="orders" data-netlify="true" netlify-honeypot="bot-field" hidden>
+      <input type="text" name="orderId" />
+      <input type="text" name="name" />
+      <input type="email" name="email" />
+      <input type="tel" name="phone" />
+      <input type="text" name="address" />
+      <input type="text" name="lines" />
+      <input type="text" name="subtotal" />
+      <input type="text" name="shipping" />
+      <input type="text" name="total" />
+      <input type="text" name="paymentMethod" />
+    </form>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
